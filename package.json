@@ -1,0 +1,13 @@
+{
+  "name": "tongji-fitness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "npm run build && python -m http.server 18803 --bind 127.0.0.1 --directory docs"
+  }
+}
